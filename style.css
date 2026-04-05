@@ -1,0 +1,14 @@
+/* Custom styles for Musical Instruments site */
+body {
+    background-color: #fce4ec;
+}
+
+.hero {
+    background: linear-gradient(135deg, #e91e63 0%, #f48fb1 100%);
+    color: white;
+    padding: 100px 0;
+}
+
+.instrument-card {
+    margin-bottom: 20px;
+}
